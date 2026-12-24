@@ -240,23 +240,43 @@ footer {
     header {
         flex-direction: column;
         align-items: center;
+        gap: 12px;
+        padding: 12px 16px;
+        min-height: 0;
     }
 
     .brand {
         justify-content: center;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .logo img {
+        width: 52px;
+        height: 52px;
     }
 
     .brand h1 {
-        font-size: 20px;
+        font-size: clamp(17px, 5vw, 20px);
+        white-space: normal;
     }
 
     nav {
-        gap: 0;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 6px 20px;
+    }
+
+    nav a {
+        padding: 8px 2px;
+        font-size: 15px;
     }
 
     footer {
         flex-direction: column;
         gap: 20px;
+        padding: 22px 18px;
     }
 
     .review-section {
@@ -265,30 +285,54 @@ footer {
         gap: 15px;
     }
 
+    .review-section h2 {
+        width: 100%;
+        text-align: center;
+    }
+
     .listings > h1 {
         font-size: 24px;
     }
 
     .listing {
         flex-direction: column;
-        gap: 18px;
+        gap: 14px;
+        padding: 14px;
     }
 
     .listing img {
         flex: none;
         width: 100%;
-        height: 200px;
+        height: clamp(140px, 42vw, 180px);
+        min-height: 0;
     }
 
     .listing-info p {
-        font-size: 14px;
+        font-size: 16px;
+        line-height: 1.6;
     }
 
     .listing-links {
-        flex-direction: column;
+        gap: 10px;
+        margin-top: 14px;
     }
 
     .listing-links .page-button {
+        flex: 1 1 135px;
         text-align: center;
+        min-height: 44px;
+        padding: 11px 14px;
+    }
+
+    .listings {
+        padding: 24px 16px;
+    }
+
+    .listings > h1 {
+        margin-bottom: 22px;
+    }
+
+    .listing-info h2 {
+        font-size: 20px;
     }
 }
